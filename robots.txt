@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://joysparkengineering.co.ke/sitemap.xml
+Sitemap: https://joysparkengineeringsolutions.co.ke/sitemap.xml
